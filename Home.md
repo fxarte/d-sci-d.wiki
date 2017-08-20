@@ -3,7 +3,7 @@
 ![background-image](http://d-sci-d.com/images/header.jpg)
 Let Data through Science help you Decide
 
-##team
+## team
 ![marlies](http://d-sci-d.com/images/marlies_profile_1.jpg)
 
-##about
+## about

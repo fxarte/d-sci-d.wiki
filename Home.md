@@ -1,6 +1,6 @@
-#Welcome d-sci-d
+# Welcome d-sci-d
 ## header
-
+[![background-image](http://d-sci-d.com/images/header.jpg)
 Let Data through Science help you Decide
 
 ##team
